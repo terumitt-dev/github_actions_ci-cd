@@ -43,7 +43,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run Qodo Merge
-        uses: qodo-ai/pr-agent@main
+        uses: qodo-ai/pr-agent@c5af43a14fc9830574e37edce3b7a85a31d68555 # main を固定
         env:
           OPENAI_KEY: ${{ secrets.OPENAI_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
